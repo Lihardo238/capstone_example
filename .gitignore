@@ -1,0 +1,6 @@
+venv/
+.env
+migrations/
+__pycache__/
+uploaded_images/
+modelnew.tflite
